@@ -223,8 +223,8 @@
             "id": 108873775,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T13:32:07Z",
-            "open_issues": 36,
+            "last_commit": "2026-11-29T14:58:44Z",
+            "open_issues": 32,
             "owner": "remult",
             "repo": "remult",
             "stars": 3219,
@@ -383,8 +383,8 @@
             "id": 764577268,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-28T10:05:50Z",
-            "open_issues": 252,
+            "last_commit": "2026-11-29T11:21:50Z",
+            "open_issues": 248,
             "owner": "jsr-io",
             "repo": "jsr",
             "stars": 2987,
@@ -539,7 +539,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T15:25:34.466Z",
+    "last_updated": "2026-11-29T15:27:22.970Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome things related to fresh",
