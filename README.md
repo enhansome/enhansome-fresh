@@ -44,7 +44,7 @@ The following frameworks provide Fresh integration.
 
 <!--lint ignore awesome-list-item-->
 
-* [Remult](https://github.com/remult/remult) ⭐ 3,220 | 🐛 33 | 🌐 TypeScript | 📅 2026-12-01 - Build Full-stack, End-to-end Type-safe CRUD Apps without the Boilerplate
+* [Remult](https://github.com/remult/remult) ⭐ 3,220 | 🐛 32 | 🌐 TypeScript | 📅 2026-12-02 - Build Full-stack, End-to-end Type-safe CRUD Apps without the Boilerplate
 
 <!--lint enable awesome-list-item-->
 
@@ -58,7 +58,7 @@ The following frameworks provide Fresh integration.
 ## Apps
 
 * [jsr.io](https://github.com/jsr-io/jsr) ⭐ 2,988 | 🐛 249 | 🌐 Rust | 📅 2026-12-01 - The open-source package registry for modern JavaScript and TypeScript.
-* [Deco](https://github.com/deco-cx/deco) ⭐ 850 | 🐛 80 | 🌐 TypeScript | 📅 2026-12-02 - Open-Source web editor based on Preact, Tailwind and TypeScript. The other side of code.
+* [Deco](https://github.com/deco-cx/deco) ⭐ 850 | 🐛 83 | 🌐 TypeScript | 📅 2026-12-03 - Open-Source web editor based on Preact, Tailwind and TypeScript. The other side of code.
 * [kview](https://github.com/kitsonk/kview) ⭐ 99 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-02 - A web interface for viewing Deno KV stores.
 * [Netzo](https://netzo.io) - Build business web apps fast, with less resources with an opinionated fresh meta-framework and development platform.
 
@@ -70,4 +70,4 @@ The following frameworks provide Fresh integration.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._

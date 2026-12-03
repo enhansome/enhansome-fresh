@@ -223,8 +223,8 @@
             "id": 108873775,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T11:16:43Z",
-            "open_issues": 33,
+            "last_commit": "2026-12-02T21:15:25Z",
+            "open_issues": 32,
             "owner": "remult",
             "repo": "remult",
             "stars": 3220,
@@ -408,8 +408,8 @@
             "id": 512911060,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T00:38:59Z",
-            "open_issues": 80,
+            "last_commit": "2026-12-03T01:30:31Z",
+            "open_issues": 83,
             "owner": "deco-cx",
             "repo": "deco",
             "stars": 850,
@@ -539,7 +539,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T02:06:58.507Z",
+    "last_updated": "2026-12-03T07:00:43.729Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome things related to fresh",
